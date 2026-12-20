@@ -6,6 +6,9 @@ export function buildReport(output, metadata = process.env) {
   const clean = output.replace(/\u001b\[[0-9;]*m/g, '');
   const tests = [];
   for (const line of clean.split(/\r?\n/)) {
+    // Stop at the summary line. Node repeats failed tests after it,
+    // and those repeated lines must not be counted again.
+    if (/^ℹ tests\b/.test(line)) break;
     const match = line.match(/^[✔✖﹣]\s+(.+?)(?:\s+\(([\d.]+)ms\))?$/u);
     if (!match) continue;
     const result = line.startsWith('✔') ? 'passed' : line.startsWith('✖') ? 'failed' : 'skipped';
