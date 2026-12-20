@@ -75,6 +75,7 @@ npm run build-report
 npm run send-report
 ```
 
+
 ## GitHub Pages
 
 The workflow deploys the static React build on pushes to `main`. Enable GitHub Pages using the `github-pages` environment if the repository has not used Pages before. The Pages version uses browser storage; the Node API is not hosted by GitHub Pages.
