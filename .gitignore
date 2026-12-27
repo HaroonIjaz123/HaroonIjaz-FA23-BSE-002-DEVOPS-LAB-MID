@@ -7,3 +7,6 @@ submissions.json
 test-report.json
 test-output.txt
 report-delivery-error.txt
+data/
+reports/
+.env
