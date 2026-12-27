@@ -15,7 +15,7 @@ export function isValidUrl(value) {
 export function validateSubmission(form) {
   const errors = [];
   if (!(form.name ?? '').trim()) errors.push('Name is required.');
-  // if (!(form.reg_no ?? '').trim()) errors.push('Registration number is required.');
+  if (!(form.reg_no ?? '').trim()) errors.push('Registration number is required.');
   if (!(form.title ?? '').trim()) errors.push('Assignment title is required.');
   const url = (form.url ?? '').trim();
   if (!url) errors.push('Submission URL is required.');
