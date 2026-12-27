@@ -1,0 +1,41 @@
+{
+  "repository": "local/repo",
+  "branch": "local",
+  "commit_sha": "local",
+  "run_id": "local",
+  "timestamp": "2026-12-20T05:13:32.402Z",
+  "summary": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "overall_status": "PASSED"
+  },
+  "tests": [
+    {
+      "name": "valid submission is saved",
+      "result": "passed",
+      "failure_message": null
+    },
+    {
+      "name": "missing registration number is rejected and not saved",
+      "result": "passed",
+      "failure_message": null
+    },
+    {
+      "name": "invalid URL is rejected and not saved",
+      "result": "passed",
+      "failure_message": null
+    },
+    {
+      "name": "valid URLs are accepted and bad URLs are rejected",
+      "result": "passed",
+      "failure_message": null
+    },
+    {
+      "name": "CI report builder keeps individual pass, fail, and skipped test results",
+      "result": "passed",
+      "failure_message": null
+    }
+  ]
+}
